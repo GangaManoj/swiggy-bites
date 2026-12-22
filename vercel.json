@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install && npm --prefix server install && npm --prefix client install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "client/dist",
+  "functions": {
+    "api/index.mjs": {
+      "maxDuration": 30,
+      "includeFiles": "server/dist/**"
+    },
+    "api/[...slug].mjs": {
+      "maxDuration": 30,
+      "includeFiles": "server/dist/**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/media/uploads/(.*)",
+      "destination": "/api/media/uploads/$1"
+    },
+    {
+      "source": "/((?!api/|media/|assets/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

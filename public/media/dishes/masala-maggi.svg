@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280">
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#4A2C00"/>
+      <stop offset="100%" stop-color="#140B00"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="35%">
+      <stop offset="0%" stop-color="#FFB703" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFB703" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#g1)"/>
+  <circle cx="360" cy="520" r="320" fill="url(#glow)"/>
+  <circle cx="360" cy="520" r="215" fill="none" stroke="#FFB703" stroke-opacity="0.28" stroke-width="3" stroke-dasharray="14 10"/>
+  <circle cx="360" cy="520" r="165" fill="#18181B" fill-opacity="0.55" stroke="#FFB703" stroke-opacity="0.55" stroke-width="4"/>
+  <text x="360" y="565" text-anchor="middle" font-size="140">🍜</text>
+  <text x="360" y="765" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="800">Butter Masala Maggi</text>
+  <text x="360" y="818" text-anchor="middle" fill="#FFB703" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600">Hostel Midnight Classic</text>
+  <text x="360" y="868" text-anchor="middle" fill="#A1A1AA" font-family="system-ui, -apple-system, sans-serif" font-size="18">Swiggy Bites · Food Photo Fallback (Upload .mp4 in Admin)</text>
+</svg>
