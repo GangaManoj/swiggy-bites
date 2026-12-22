@@ -4,7 +4,7 @@
 
 Swiggy Bites is a mobile-first, SQL-driven, Reels-style food discovery and immediate commerce prototype built for the **Swiggy Food for Thought Challenge 2.0**.
 
-> **Competition & Prototype Notice:** Private competition material. All seed datasets, Student Rewards, checkout flows, and simulated order tracking are strictly local simulations. No real Swiggy credentials, payment gateways, or live orders are used.
+> **Prototype Notice:** All seed datasets, Student Rewards, checkout flows, and simulated order tracking are strictly local simulations. No real Swiggy credentials, payment gateways, or live orders are used.
 
 ---
 
